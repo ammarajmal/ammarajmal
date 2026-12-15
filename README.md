@@ -18,7 +18,7 @@ I build camera-based perception and measurement systems for robotics and enginee
 | Project | What it shows |
 |---|---|
 | [**ros-multicam-displacement-tracking**](https://github.com/ammarajmal/ros-multicam-displacement-tracking) | ROS multi-camera AprilTag system: software sync (≤ 1.5 ms between cameras), real-time 3-D displacement. *IEEE Access 2026* |
-| [**multicam-vibration-tracking**](https://github.com/ammarajmal/multicam-vibration-tracking) | Offline multi-camera tracking: AprilTag pose + KLT optical-flow recovery for vibration measurement |
+| [**multicam-vibration-tracking**](https://github.com/ammarajmal/multicam-vibration-tracking) | *In development:* offline multi-camera tracking library: bag export, AprilTag pose, clock-drift synchronisation |
 | [**camera-laser-validation-pipeline**](https://github.com/ammarajmal/camera-laser-validation-pipeline) | Reproducible camera vs. laser analysis pipeline for wind-tunnel tests: config-driven, with quality gates |
 | [**bridge-deck-vibration-vision-analysis**](https://github.com/ammarajmal/bridge-deck-vibration-vision-analysis) | Frame-timing and spectral analysis behind the *Sensors 2026* paper |
 | [**leafbot**](https://github.com/ammarajmal/leafbot) · [**plant-robotics-lab**](https://github.com/ammarajmal/plant-robotics-lab) | *In progress:* leaf selection, cross-camera tracking through gripper occlusion, and grasping on a low-cost arm with RealSense cameras |
